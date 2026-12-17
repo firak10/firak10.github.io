@@ -1,13 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lucas Firak Dev — Web Design & Landing Pages</title>
-  <meta name="description" content="Criação de landing pages de alta conversão e sites profissionais sob medida. Atendimento para todo o Brasil. Qualidade e experiência." />
+
+  <title>Criação de Sites em Ponta Grossa | Lucas Firak Dev</title>
+
+  <meta name="description" content="Criação de sites profissionais, landing pages e sistemas web em Ponta Grossa - PR e para todo o Brasil. Desenvolvimento sob medida por Lucas Firak." />
+
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#f8fafc" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="Lucas Firak Dev | Criação de Sites e Soluções Web" />
+  <meta property="og:description" content="Sites profissionais, landing pages e sistemas web desenvolvidos sob medida em Ponta Grossa e para todo o Brasil." />
+  <meta property="og:image" content="https://image.thum.io/get/width/1200/crop/630/noanimate/https://digitalcardpg.com/" />
+  <meta property="og:image:alt" content="Projeto desenvolvido por Lucas Firak" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lucas Firak Dev | Desenvolvimento Web" />
+  <meta name="twitter:description" content="Criação de sites, landing pages e sistemas web sob medida." />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Dados estruturados -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Lucas Firak Dev",
+    "description": "Desenvolvimento de sites profissionais, landing pages e sistemas web sob medida.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ponta Grossa",
+      "addressRegion": "PR",
+      "addressCountry": "BR"
+    },
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Ponta Grossa"
+      },
+      {
+        "@type": "Country",
+        "name": "Brasil"
+      }
+    ],
+    "serviceType": [
+      "Criação de sites",
+      "Landing Pages",
+      "Desenvolvimento de sistemas web",
+      "Otimização de sites"
+    ],
+    "sameAs": [
+      "https://instagram.com/lucasfirak.dev",
+      "https://firak10.github.io/portifolio/"
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -33,11 +89,12 @@
 
     html {
       scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       -webkit-font-smoothing: antialiased;
@@ -48,6 +105,11 @@
       text-decoration: none;
     }
 
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
     .container {
       width: 100%;
       max-width: 1120px;
@@ -55,12 +117,13 @@
       padding: 0 24px;
     }
 
-    /* Header */
+    /* HEADER */
+
     header {
       position: sticky;
       top: 0;
       z-index: 100;
-      background: rgba(248, 250, 252, 0.88);
+      background: rgba(248, 250, 252, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -80,6 +143,7 @@
       display: flex;
       align-items: center;
       gap: 8px;
+      white-space: nowrap;
     }
 
     .logo-badge {
@@ -98,14 +162,14 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
-      font-size: 0.95rem;
+      gap: 22px;
+      font-size: 0.9rem;
       font-weight: 500;
       color: var(--text-muted);
     }
 
     .nav-links a:hover {
-      color: var(--text);
+      color: var(--primary);
     }
 
     .nav-actions {
@@ -133,7 +197,6 @@
       padding: 6px 12px;
       border-radius: 999px;
       cursor: pointer;
-      transition: all 0.2s ease;
     }
 
     .lang-btn.active {
@@ -142,7 +205,8 @@
       box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
     }
 
-    /* Buttons */
+    /* BUTTONS */
+
     .btn {
       display: inline-flex;
       align-items: center;
@@ -155,12 +219,13 @@
       transition: all 0.2s ease;
       cursor: pointer;
       border: 1px solid transparent;
+      font-family: inherit;
     }
 
     .btn-primary {
       background: var(--whatsapp);
       color: #fff;
-      box-shadow: 0 8px 20px -6px rgba(22, 163, 74, 0.45);
+      box-shadow: 0 8px 20px -6px rgba(22, 163, 74, 0.35);
     }
 
     .btn-primary:hover {
@@ -185,9 +250,10 @@
       border-radius: 10px;
     }
 
-    /* Hero */
+    /* HERO */
+
     .hero {
-      padding: 80px 0 64px;
+      padding: 88px 0 68px;
       text-align: center;
     }
 
@@ -206,12 +272,12 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.1rem, 5vw, 3.6rem);
+      font-size: clamp(2.1rem, 5vw, 3.5rem);
       line-height: 1.12;
-      letter-spacing: -0.03em;
+      letter-spacing: -0.04em;
       font-weight: 800;
-      max-width: 820px;
-      margin: 0 auto 20px;
+      max-width: 900px;
+      margin: 0 auto 22px;
     }
 
     .hero h1 span {
@@ -219,9 +285,9 @@
     }
 
     .hero p {
-      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      font-size: clamp(1.05rem, 2vw, 1.18rem);
       color: var(--text-muted);
-      max-width: 640px;
+      max-width: 720px;
       margin: 0 auto 32px;
     }
 
@@ -257,20 +323,31 @@
       background: var(--whatsapp);
     }
 
-    /* Sections */
+    /* SECTIONS */
+
     section {
-      padding: 64px 0;
+      padding: 72px 0;
     }
 
     .section-header {
       text-align: center;
-      max-width: 640px;
+      max-width: 700px;
       margin: 0 auto 44px;
+    }
+
+    .section-label {
+      display: inline-block;
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
     }
 
     .section-header h2 {
       font-size: clamp(1.7rem, 3.2vw, 2.3rem);
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
       font-weight: 800;
       margin-bottom: 12px;
     }
@@ -280,16 +357,115 @@
       font-size: 1.02rem;
     }
 
-    /* Cards Grid */
+    /* PORTFOLIO */
+
+    .portfolio-section {
+      background: var(--surface-alt);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px -15px rgba(15, 23, 42, 0.18);
+    }
+
+    .project-preview {
+      position: relative;
+      overflow: hidden;
+      background: #e2e8f0;
+      aspect-ratio: 16 / 10;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      transition: transform 0.4s ease;
+    }
+
+    .project-card:hover .project-preview img {
+      transform: scale(1.035);
+    }
+
+    .project-content {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      flex: 1;
+    }
+
+    .project-type {
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      margin-bottom: 9px;
+    }
+
+    .project-content h3 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .project-content p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 20px;
+      flex: 1;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.9rem;
+    }
+
+    .project-link:hover {
+      color: var(--primary-hover);
+      gap: 11px;
+    }
+
+    .portfolio-more {
+      text-align: center;
+      margin-top: 36px;
+    }
+
+    /* SERVICE CARDS */
+
     .grid-3 {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 24px;
     }
 
     .grid-2 {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 24px;
     }
 
@@ -321,17 +497,60 @@
     }
 
     .card h3 {
-      font-size: 1.2rem;
+      font-size: 1.15rem;
       font-weight: 700;
       margin-bottom: 10px;
     }
 
     .card p {
       color: var(--text-muted);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
     }
 
-    /* Process */
+    /* TECHNOLOGIES */
+
+    .tech-section {
+      background: var(--surface-alt);
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    .tech-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text);
+      box-shadow: 0 3px 10px rgba(15, 23, 42, 0.03);
+    }
+
+    .tech-item span {
+      color: var(--primary);
+      font-weight: 800;
+    }
+
+    .tech-note {
+      text-align: center;
+      margin: 24px auto 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+      max-width: 600px;
+    }
+
+    /* PROCESS */
+
     .step-num {
       display: inline-block;
       font-size: 0.8rem;
@@ -343,36 +562,8 @@
       margin-bottom: 14px;
     }
 
-    /* Portfolio Banner */
-    .portfolio-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 40px;
-      box-shadow: var(--shadow);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 32px;
-      flex-wrap: wrap;
-    }
+    /* CTA */
 
-    .portfolio-text {
-      max-width: 580px;
-    }
-
-    .portfolio-text h2 {
-      font-size: clamp(1.5rem, 3vw, 2rem);
-      font-weight: 800;
-      margin-bottom: 12px;
-      letter-spacing: -0.02em;
-    }
-
-    .portfolio-text p {
-      color: var(--text-muted);
-    }
-
-    /* CTA Final */
     .cta-box {
       background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
       color: #fff;
@@ -385,13 +576,13 @@
     .cta-box h2 {
       font-size: clamp(1.8rem, 3.5vw, 2.5rem);
       font-weight: 800;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
       margin-bottom: 14px;
     }
 
     .cta-box p {
       color: #cbd5e1;
-      max-width: 560px;
+      max-width: 600px;
       margin: 0 auto 28px;
       font-size: 1.05rem;
     }
@@ -413,7 +604,8 @@
       background: rgba(255, 255, 255, 0.18);
     }
 
-    /* Footer */
+    /* FOOTER */
+
     footer {
       border-top: 1px solid var(--border);
       padding: 36px 0;
@@ -438,10 +630,11 @@
     }
 
     .footer-links a:hover {
-      color: var(--text);
+      color: var(--primary);
     }
 
-    /* Floating WhatsApp */
+    /* FLOATING WHATSAPP */
+
     .wa-float {
       position: fixed;
       right: 20px;
@@ -464,394 +657,1026 @@
       background: var(--whatsapp-hover);
     }
 
-    /* Responsive */
-    @media (max-width: 900px) {
-      .grid-3 {
-        grid-template-columns: 1fr;
+    /* RESPONSIVE */
+
+    @media (max-width: 950px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+
       .nav-links {
         display: none;
       }
     }
 
     @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .projects-grid,
+      .grid-3,
       .grid-2 {
         grid-template-columns: 1fr;
       }
+
       .hero {
-        padding: 56px 0 44px;
+        padding: 58px 0 48px;
       }
-      .portfolio-box {
-        padding: 28px;
+
+      section {
+        padding: 56px 0;
       }
+
+      .section-header {
+        margin-bottom: 32px;
+      }
+
+      .project-content {
+        padding: 22px;
+      }
+
       .cta-box {
         padding: 40px 22px;
       }
+
+      .footer-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .footer-links {
+        justify-content: center;
+      }
+
       .hide-mobile {
         display: none;
+      }
+
+      .trust-strip {
+        gap: 12px 20px;
+      }
+
+      .wa-float {
+        right: 16px;
+        bottom: 16px;
+        width: 54px;
+        height: 54px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
       }
     }
   </style>
 </head>
+
 <body>
 
-  <!-- Header -->
+  <!-- HEADER -->
+
   <header>
     <div class="container nav">
-      <a href="#" class="logo">
+
+      <a href="#" class="logo" aria-label="Lucas Firak Dev - Início">
         <span class="logo-badge">&lt;/&gt;</span>
         <span>Lucas Firak Dev</span>
       </a>
 
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#projetos" data-i18n="nav_projects">Projetos</a>
         <a href="#servicos" data-i18n="nav_services">Serviços</a>
         <a href="#diferenciais" data-i18n="nav_why">Diferenciais</a>
-        <a href="#processo" data-i18n="nav_process">Como Funciona</a>
-        <a href="https://firak10.github.io/portifolio/" target="_blank" rel="noopener" data-i18n="nav_portfolio">Portfólio</a>
+        <a href="#tecnologias" data-i18n="nav_tech">Tecnologias</a>
+        <a href="#processo" data-i18n="nav_process">Processo</a>
       </nav>
 
       <div class="nav-actions">
-        <div class="lang-switch" role="group" aria-label="Language switcher">
-          <button type="button" class="lang-btn active" data-lang="pt">PT</button>
-          <button type="button" class="lang-btn" data-lang="en">EN</button>
+
+        <div class="lang-switch" role="group" aria-label="Selecionar idioma">
+          <button type="button" class="lang-btn active" data-lang="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
         </div>
-        <a href="https://wa.me/5542999359359" target="_blank" rel="noopener" class="btn btn-primary btn-sm hide-mobile wa-link" data-i18n="nav_cta">
+
+        <a href="https://wa.me/5542999359359"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="btn btn-primary btn-sm hide-mobile wa-link"
+           data-i18n="nav_cta">
           Orçamento
         </a>
+
       </div>
     </div>
   </header>
 
   <main>
-    <!-- Hero -->
+
+    <!-- HERO -->
+
     <section class="hero">
       <div class="container">
+
         <div class="eyebrow" data-i18n="hero_eyebrow">
-          Atendimento para todo o Brasil • Qualidade e experiência
+          Desenvolvimento Web em Ponta Grossa - PR
         </div>
+
         <h1 data-i18n="hero_title">
-          Landing Pages e Sites Profissionais que <span>geram resultados</span>
+          Criação de Sites e Soluções Web que
+          <span>impulsionam seu negócio</span>
         </h1>
+
         <p data-i18n="hero_subtitle">
-          Transformo a presença digital da sua empresa com páginas rápidas, design moderno e foco total em conversão — prontas para atrair clientes pelo Google e redes sociais.
+          Desenvolvo sites profissionais, landing pages e sistemas web sob medida para empresas e profissionais de Ponta Grossa e de todo o Brasil. Design moderno, tecnologia e foco nos objetivos do seu negócio.
         </p>
 
         <div class="hero-cta">
-          <a href="https://wa.me/5542999359359" target="_blank" rel="noopener" class="btn btn-primary wa-link">
+
+          <a href="https://wa.me/5542999359359"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-primary wa-link">
+
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.17L2 22l4.98-1.56A9.94 9.94 0 1 0 12.03 2zm0 18.14a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.95.92.95-2.88-.2-.3a8.2 8.2 0 1 1 6.67 3.58zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.37-1.71c-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.04s.88 2.37 1 2.53c.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.57.2-1.06.14-1.18-.06-.1-.22-.16-.47-.29z"/>
+              <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.17L2 22l4.98-1.56A9.94 9.94 0 1 0 12.03 2zm0 18.14a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.95.92.95-2.88-.2-.3a8.2 8.2 0 1 1 6.67 3.58z"/>
             </svg>
-            <span data-i18n="hero_cta_wa">Falar no WhatsApp</span>
+
+            <span data-i18n="hero_cta_wa">Conversar sobre meu projeto</span>
           </a>
-          <a href="https://firak10.github.io/portifolio/" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="hero_cta_portfolio">
-            Ver Portfólio
+
+          <a href="#projetos" class="btn btn-secondary" data-i18n="hero_cta_projects">
+            Conhecer projetos
           </a>
+
         </div>
 
         <div class="trust-strip">
-          <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust_1">Design 100% responsivo</span></div>
-          <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust_2">Código limpo e alta velocidade</span></div>
-          <div class="trust-item"><span class="trust-dot"></span><span data-i18n="trust_3">Atendimento direto com o dev</span></div>
+
+          <div class="trust-item">
+            <span class="trust-dot"></span>
+            <span data-i18n="trust_1">Design responsivo</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-dot"></span>
+            <span data-i18n="trust_2">Desenvolvimento sob medida</span>
+          </div>
+
+          <div class="trust-item">
+            <span class="trust-dot"></span>
+            <span data-i18n="trust_3">Atendimento direto com o desenvolvedor</span>
+          </div>
+
         </div>
+
       </div>
     </section>
 
-    <!-- Services -->
-    <section id="servicos">
+
+    <!-- PROJETOS -->
+
+    <section id="projetos" class="portfolio-section">
+
       <div class="container">
+
         <div class="section-header">
-          <h2 data-i18n="services_title">O que eu desenvolvo</h2>
-          <p data-i18n="services_subtitle">Soluções sob medida para posicionar sua marca na internet com credibilidade e performance.</p>
+
+          <span class="section-label" data-i18n="projects_label">
+            Portfólio
+          </span>
+
+          <h2 data-i18n="projects_title">
+            Projetos que saíram do papel
+          </h2>
+
+          <p data-i18n="projects_subtitle">
+            Conheça alguns projetos e soluções digitais desenvolvidos por mim.
+          </p>
+
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- DIGITAL CARD -->
+
+          <article class="project-card">
+
+            <a href="https://digitalcardpg.com/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-preview"
+               aria-label="Visitar Digital Card do Brasil">
+
+              <img
+                src="https://image.thum.io/get/width/1200/crop/750/noanimate/https://digitalcardpg.com/"
+                alt="Prévia do site Digital Card do Brasil, projeto desenvolvido por Lucas Firak"
+                loading="lazy"
+                decoding="async"
+                width="1200"
+                height="750"
+              />
+
+            </a>
+
+            <div class="project-content">
+
+              <span class="project-type" data-i18n="project_1_type">
+                Site institucional
+              </span>
+
+              <h3>Digital Card</h3>
+
+              <p data-i18n="project_1_desc">
+                Site institucional e catálogo digital de produtos personalizados, com apresentação de serviços e canais de contato.
+              </p>
+
+              <a href="https://digitalcardpg.com/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="project-link">
+
+                <span data-i18n="project_visit">Visitar projeto</span>
+                <span aria-hidden="true">↗</span>
+
+              </a>
+
+            </div>
+
+          </article>
+
+
+          <!-- APROXIME AQUI -->
+
+          <article class="project-card">
+
+            <a href="https://aproximeaqui.com.br/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-preview"
+               aria-label="Visitar AproximeAqui">
+
+              <img
+                src="https://image.thum.io/get/width/1200/crop/750/noanimate/https://aproximeaqui.com.br/"
+                alt="Prévia do AproximeAqui, projeto desenvolvido por Lucas Firak"
+                loading="lazy"
+                decoding="async"
+                width="1200"
+                height="750"
+              />
+
+            </a>
+
+            <div class="project-content">
+
+              <span class="project-type" data-i18n="project_2_type">
+                Plataforma digital
+              </span>
+
+              <h3>AproximeAqui</h3>
+
+              <p data-i18n="project_2_desc">
+                Projeto digital voltado à presença online e à criação de soluções para aproximar negócios e seus clientes.
+              </p>
+
+              <a href="https://aproximeaqui.com.br/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="project-link">
+
+                <span data-i18n="project_visit">Visitar projeto</span>
+                <span aria-hidden="true">↗</span>
+
+              </a>
+
+            </div>
+
+          </article>
+
+
+          <!-- VIRTUAL AGENDA -->
+
+          <article class="project-card">
+
+            <a href="https://virtualagenda.com.br/"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="project-preview"
+               aria-label="Visitar VirtualAgenda">
+
+              <img
+                src="https://image.thum.io/get/width/1200/crop/750/noanimate/https://virtualagenda.com.br/"
+                alt="Prévia do VirtualAgenda, projeto desenvolvido por Lucas Firak"
+                loading="lazy"
+                decoding="async"
+                width="1200"
+                height="750"
+              />
+
+            </a>
+
+            <div class="project-content">
+
+              <span class="project-type" data-i18n="project_3_type">
+                Sistema web
+              </span>
+
+              <h3>VirtualAgenda</h3>
+
+              <p data-i18n="project_3_desc">
+                Plataforma de agendamento online desenvolvida para facilitar a organização de horários e o atendimento de profissionais autônomos.
+              </p>
+
+              <a href="https://virtualagenda.com.br/"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="project-link">
+
+                <span data-i18n="project_visit">Visitar projeto</span>
+                <span aria-hidden="true">↗</span>
+
+              </a>
+
+            </div>
+
+          </article>
+
+        </div>
+
+        <div class="portfolio-more">
+
+          <a href="https://firak10.github.io/portifolio/"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn btn-secondary"
+             data-i18n="projects_more">
+
+            Ver outros projetos →
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SERVIÇOS -->
+
+    <section id="servicos">
+
+      <div class="container">
+
+        <div class="section-header">
+
+          <span class="section-label" data-i18n="services_label">
+            Serviços
+          </span>
+
+          <h2 data-i18n="services_title">
+            Soluções digitais para seu negócio
+          </h2>
+
+          <p data-i18n="services_subtitle">
+            Desenvolvimento personalizado para transformar suas ideias em projetos funcionais.
+          </p>
+
         </div>
 
         <div class="grid-3">
+
           <article class="card">
+
             <div class="card-icon">🚀</div>
-            <h3 data-i18n="srv_1_title">Landing Pages de Conversão</h3>
-            <p data-i18n="srv_1_desc">Páginas estratégicas criadas para campanhas de Google Ads e Meta Ads, com foco em transformar visitantes em contatos no WhatsApp.</p>
+
+            <h3 data-i18n="srv_1_title">
+              Landing Pages
+            </h3>
+
+            <p data-i18n="srv_1_desc">
+              Páginas estratégicas para apresentar serviços, divulgar produtos e transformar visitantes em contatos e oportunidades.
+            </p>
+
           </article>
 
           <article class="card">
+
             <div class="card-icon">🌐</div>
-            <h3 data-i18n="srv_2_title">Sites Institucionais</h3>
-            <p data-i18n="srv_2_desc">Sites completos e profissionais para empresas e autônomos que precisam transmitir autoridade, confiança e facilitar o contato.</p>
+
+            <h3 data-i18n="srv_2_title">
+              Sites Institucionais
+            </h3>
+
+            <p data-i18n="srv_2_desc">
+              Sites profissionais para empresas e autônomos que precisam fortalecer sua presença digital e transmitir credibilidade.
+            </p>
+
           </article>
 
           <article class="card">
-            <div class="card-icon">⚡</div>
-            <h3 data-i18n="srv_3_title">Otimização & Performance</h3>
-            <p data-i18n="srv_3_desc">Páginas leves, estrutura otimizada para SEO básico e experiência fluida tanto no celular quanto no computador.</p>
+
+            <div class="card-icon">⚙️</div>
+
+            <h3 data-i18n="srv_3_title">
+              Sistemas e Aplicações Web
+            </h3>
+
+            <p data-i18n="srv_3_desc">
+              Sistemas personalizados, plataformas online e aplicações para automatizar processos e resolver necessidades específicas.
+            </p>
+
           </article>
+
         </div>
+
       </div>
+
     </section>
 
-    <!-- Why Me -->
+
+    <!-- DIFERENCIAIS -->
+
     <section id="diferenciais">
+
       <div class="container">
+
         <div class="section-header">
-          <h2 data-i18n="why_title">Qualidade e experiência em cada detalhe</h2>
-          <p data-i18n="why_subtitle">Sem templates engessados: cada projeto é pensado para o objetivo do seu negócio.</p>
+
+          <span class="section-label" data-i18n="why_label">
+            Diferenciais
+          </span>
+
+          <h2 data-i18n="why_title">
+            Tecnologia e cuidado em cada detalhe
+          </h2>
+
+          <p data-i18n="why_subtitle">
+            Cada projeto é pensado considerando os objetivos, as necessidades e a identidade do negócio.
+          </p>
+
         </div>
 
         <div class="grid-2">
+
           <article class="card">
-            <h3 data-i18n="why_1_title">Experiência técnica real</h3>
-            <p data-i18n="why_1_desc">Desenvolvimento profissional com boas práticas, código organizado e foco em estabilidade, segurança e carregamento rápido.</p>
+
+            <h3 data-i18n="why_1_title">
+              Desenvolvimento sob medida
+            </h3>
+
+            <p data-i18n="why_1_desc">
+              Soluções construídas conforme as necessidades do projeto, evitando limitações desnecessárias de modelos prontos.
+            </p>
+
           </article>
 
           <article class="card">
-            <h3 data-i18n="why_2_title">Feito para o celular primeiro</h3>
-            <p data-i18n="why_2_desc">A maioria dos seus clientes acessa pelo smartphone. Todo o layout é testado para ficar claro, rápido e fácil de clicar.</p>
+
+            <h3 data-i18n="why_2_title">
+              Experiência em dispositivos móveis
+            </h3>
+
+            <p data-i18n="why_2_desc">
+              Layouts responsivos, navegação intuitiva e atenção especial à experiência de quem acessa pelo celular.
+            </p>
+
           </article>
 
           <article class="card">
-            <h3 data-i18n="why_3_title">Atendimento para todo o Brasil</h3>
-            <p data-i18n="why_3_desc">Comunicação ágil e direta pelo WhatsApp, do briefing inicial até a publicação final do seu site no ar.</p>
+
+            <h3 data-i18n="why_3_title">
+              Performance e organização
+            </h3>
+
+            <p data-i18n="why_3_desc">
+              Código organizado, atenção ao carregamento e boas práticas de desenvolvimento e SEO técnico.
+            </p>
+
           </article>
 
           <article class="card">
-            <h3 data-i18n="why_4_title">Integração com WhatsApp e Redes</h3>
-            <p data-i18n="why_4_desc">Botões de ação bem posicionados, links diretos para Instagram, Google e formulários para facilitar a vida do seu cliente.</p>
+
+            <h3 data-i18n="why_4_title">
+              Atendimento direto
+            </h3>
+
+            <p data-i18n="why_4_desc">
+              Comunicação direta com quem desenvolve seu projeto, desde o planejamento até a publicação.
+            </p>
+
           </article>
+
         </div>
+
       </div>
+
     </section>
 
-    <!-- Process -->
-    <section id="processo">
+
+    <!-- TECNOLOGIAS -->
+
+    <section id="tecnologias" class="tech-section">
+
       <div class="container">
+
         <div class="section-header">
-          <h2 data-i18n="proc_title">Como funciona o projeto</h2>
-          <p data-i18n="proc_subtitle">Um processo simples e transparente para colocar sua página no ar sem dor de cabeça.</p>
+
+          <span class="section-label" data-i18n="tech_label">
+            Tecnologias
+          </span>
+
+          <h2 data-i18n="tech_title">
+            Ferramentas para construir boas soluções
+          </h2>
+
+          <p data-i18n="tech_subtitle">
+            Tecnologias utilizadas no desenvolvimento de projetos web, aplicações e integrações.
+          </p>
+
+        </div>
+
+        <div class="tech-list">
+
+          <div class="tech-item"><span>HTML</span> HTML5</div>
+          <div class="tech-item"><span>CSS</span> CSS3</div>
+          <div class="tech-item"><span>JS</span> JavaScript</div>
+          <div class="tech-item"><span>R</span> React</div>
+          <div class="tech-item"><span>V</span> Vite</div>
+          <div class="tech-item"><span>DB</span> MySQL</div>
+          <div class="tech-item"><span>PG</span> PostgreSQL</div>
+          <div class="tech-item"><span>S</span> Supabase</div>
+          <div class="tech-item"><span>CF</span> Cloudflare</div>
+          <div class="tech-item"><span>API</span> Integrações</div>
+
+        </div>
+
+        <p class="tech-note" data-i18n="tech_note">
+          A escolha das tecnologias depende das características e necessidades de cada projeto.
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- PROCESSO -->
+
+    <section id="processo">
+
+      <div class="container">
+
+        <div class="section-header">
+
+          <span class="section-label" data-i18n="proc_label">
+            Processo
+          </span>
+
+          <h2 data-i18n="proc_title">
+            Como funciona o desenvolvimento
+          </h2>
+
+          <p data-i18n="proc_subtitle">
+            Um processo simples e transparente para transformar sua ideia em um projeto publicado.
+          </p>
+
         </div>
 
         <div class="grid-3">
+
           <article class="card">
+
             <span class="step-num" data-i18n="proc_1_tag">Passo 01</span>
-            <h3 data-i18n="proc_1_title">Alinhamento</h3>
-            <p data-i18n="proc_1_desc">Conversamos no WhatsApp para entender seu público, seu serviço e o objetivo da página.</p>
-          </article>
 
-          <article class="card">
-            <span class="step-num" data-i18n="proc_2_tag">Passo 02</span>
-            <h3 data-i18n="proc_2_title">Criação e Ajustes</h3>
-            <p data-i18n="proc_2_desc">Desenvolvo o design e o código sob medida e envio a prévia para você revisar e aprovar.</p>
-          </article>
+            <h3 data-i18n="proc_1_title">
+              Planejamento
+            </h3>
 
-          <article class="card">
-            <span class="step-num" data-i18n="proc_3_tag">Passo 03</span>
-            <h3 data-i18n="proc_3_title">Publicação</h3>
-            <p data-i18n="proc_3_desc">Com tudo aprovado, sua página vai ao ar rápida, responsiva e pronta para receber clientes.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Portfolio -->
-    <section>
-      <div class="container">
-        <div class="portfolio-box">
-          <div class="portfolio-text">
-            <h2 data-i18n="port_title">Quer ver alguns trabalhos?</h2>
-            <p data-i18n="port_desc">
-              Acesse meu portfólio básico para conferir projetos já publicados. Ele está em constante atualização, mas já dá para ter uma ideia do estilo e da qualidade das entregas.
+            <p data-i18n="proc_1_desc">
+              Conversamos para entender seu negócio, suas necessidades e o objetivo do projeto.
             </p>
-          </div>
-          <a href="https://firak10.github.io/portifolio/" target="_blank" rel="noopener" class="btn btn-secondary" data-i18n="port_btn">
-            Acessar Portfólio →
-          </a>
+
+          </article>
+
+          <article class="card">
+
+            <span class="step-num" data-i18n="proc_2_tag">Passo 02</span>
+
+            <h3 data-i18n="proc_2_title">
+              Desenvolvimento
+            </h3>
+
+            <p data-i18n="proc_2_desc">
+              O projeto é desenvolvido e apresentado para avaliação, com ajustes conforme o alinhamento realizado.
+            </p>
+
+          </article>
+
+          <article class="card">
+
+            <span class="step-num" data-i18n="proc_3_tag">Passo 03</span>
+
+            <h3 data-i18n="proc_3_title">
+              Publicação
+            </h3>
+
+            <p data-i18n="proc_3_desc">
+              Após a aprovação, realizamos a publicação e os ajustes finais para colocar seu projeto no ar.
+            </p>
+
+          </article>
+
         </div>
+
       </div>
+
     </section>
 
-    <!-- Final CTA -->
-    <section>
+
+    <!-- CTA FINAL -->
+
+    <section id="contato">
+
       <div class="container">
+
         <div class="cta-box">
-          <h2 data-i18n="cta_title">Vamos tirar seu site do papel?</h2>
+
+          <h2 data-i18n="cta_title">
+            Tem uma ideia? Vamos desenvolver juntos.
+          </h2>
+
           <p data-i18n="cta_subtitle">
-            Me chame no WhatsApp e conte um pouco sobre o seu projeto. Atendimento rápido para todo o Brasil.
+            Conte um pouco sobre seu projeto. Vamos conversar sobre a melhor solução para seu negócio.
           </p>
+
           <div class="cta-actions">
-            <a href="https://wa.me/5542999359359" target="_blank" rel="noopener" class="btn btn-primary wa-link" data-i18n="cta_wa">
-              Chamar no WhatsApp (42) 99935-9359
+
+            <a href="https://wa.me/5542999359359"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-primary wa-link"
+               data-i18n="cta_wa">
+
+              Conversar pelo WhatsApp
             </a>
-            <a href="https://instagram.com/lucasfirak.dev" target="_blank" rel="noopener" class="btn btn-ghost-light">
+
+            <a href="https://instagram.com/lucasfirak.dev"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-ghost-light">
+
               @lucasfirak.dev
             </a>
+
           </div>
+
         </div>
+
       </div>
+
     </section>
+
   </main>
 
-  <!-- Footer -->
+
+  <!-- FOOTER -->
+
   <footer>
+
     <div class="container footer-inner">
-      <div>© <span id="year"></span> <strong>Lucas Firak Dev</strong> — <span data-i18n="footer_rights">Desenvolvimento Web para todo o Brasil.</span></div>
-      <div class="footer-links">
-        <a href="https://firak10.github.io/portifolio/" target="_blank" rel="noopener" data-i18n="nav_portfolio">Portfólio</a>
-        <a href="https://instagram.com/lucasfirak.dev" target="_blank" rel="noopener">Instagram: @lucasfirak.dev</a>
-        <a href="https://wa.me/5542999359359" target="_blank" rel="noopener" class="wa-link">WhatsApp</a>
+
+      <div>
+        © <span id="year"></span>
+        <strong>Lucas Firak Dev</strong> —
+        <span data-i18n="footer_rights">
+          Desenvolvimento Web em Ponta Grossa e para todo o Brasil.
+        </span>
       </div>
+
+      <div class="footer-links">
+
+        <a href="https://firak10.github.io/portifolio/"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-i18n="nav_projects">
+          Projetos
+        </a>
+
+        <a href="https://instagram.com/lucasfirak.dev"
+           target="_blank"
+           rel="noopener noreferrer">
+          Instagram
+        </a>
+
+        <a href="https://wa.me/5542999359359"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="wa-link">
+          WhatsApp
+        </a>
+
+      </div>
+
     </div>
+
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="https://wa.me/5542999359359" target="_blank" rel="noopener" class="wa-float wa-link" aria-label="WhatsApp">
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.17L2 22l4.98-1.56A9.94 9.94 0 1 0 12.03 2zm0 18.14a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.95.92.95-2.88-.2-.3a8.2 8.2 0 1 1 6.67 3.58zm4.5-6.15c-.25-.12-1.46-.72-1.69-.8-.22-.08-.39-.12-.55.12-.16.25-.63.8-.78.97-.14.16-.29.18-.53.06a6.73 6.73 0 0 1-1.98-1.22 7.45 7.45 0 0 1-1.37-1.71c-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47c-.16 0-.43.06-.65.31-.22.25-.86.84-.86 2.04s.88 2.37 1 2.53c.12.16 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.51.59.19 1.12.16 1.54.1.47-.07 1.46-.6 1.67-1.18.2-.57.2-1.06.14-1.18-.06-.1-.22-.16-.47-.29z"/>
+
+  <!-- WHATSAPP FLUTUANTE -->
+
+  <a href="https://wa.me/5542999359359"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="wa-float wa-link"
+     aria-label="Conversar pelo WhatsApp">
+
+    <svg width="28" height="28" viewBox="0 0 24 24"
+         fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2a9.94 9.94 0 0 0-8.44 15.17L2 22l4.98-1.56A9.94 9.94 0 1 0 12.03 2zm0 18.14a8.18 8.18 0 0 1-4.17-1.14l-.3-.18-2.95.92.95-2.88-.2-.3a8.2 8.2 0 1 1 6.67 3.58z"/>
     </svg>
+
   </a>
 
+
+  <!-- JAVASCRIPT -->
+
   <script>
+
     const translations = {
+
       pt: {
+
+        nav_projects: "Projetos",
         nav_services: "Serviços",
         nav_why: "Diferenciais",
-        nav_process: "Como Funciona",
-        nav_portfolio: "Portfólio",
+        nav_tech: "Tecnologias",
+        nav_process: "Processo",
         nav_cta: "Orçamento",
-        hero_eyebrow: "Atendimento para todo o Brasil • Qualidade e experiência",
-        hero_title: 'Landing Pages e Sites Profissionais que <span>geram resultados</span>',
-        hero_subtitle: "Transformo a presença digital da sua empresa com páginas rápidas, design moderno e foco total em conversão — prontas para atrair clientes pelo Google e redes sociais.",
-        hero_cta_wa: "Falar no WhatsApp",
-        hero_cta_portfolio: "Ver Portfólio",
-        trust_1: "Design 100% responsivo",
-        trust_2: "Código limpo e alta velocidade",
-        trust_3: "Atendimento direto com o dev",
-        services_title: "O que eu desenvolvo",
-        services_subtitle: "Soluções sob medida para posicionar sua marca na internet com credibilidade e performance.",
-        srv_1_title: "Landing Pages de Conversão",
-        srv_1_desc: "Páginas estratégicas criadas para campanhas de Google Ads e Meta Ads, com foco em transformar visitantes em contatos no WhatsApp.",
+
+        hero_eyebrow: "Desenvolvimento Web em Ponta Grossa - PR",
+
+        hero_title: 'Criação de Sites e Soluções Web que <span>impulsionam seu negócio</span>',
+
+        hero_subtitle: "Desenvolvo sites profissionais, landing pages e sistemas web sob medida para empresas e profissionais de Ponta Grossa e de todo o Brasil. Design moderno, tecnologia e foco nos objetivos do seu negócio.",
+
+        hero_cta_wa: "Conversar sobre meu projeto",
+        hero_cta_projects: "Conhecer projetos",
+
+        trust_1: "Design responsivo",
+        trust_2: "Desenvolvimento sob medida",
+        trust_3: "Atendimento direto com o desenvolvedor",
+
+        projects_label: "Portfólio",
+        projects_title: "Projetos que saíram do papel",
+        projects_subtitle: "Conheça alguns projetos e soluções digitais desenvolvidos por mim.",
+
+        project_1_type: "Site institucional",
+        project_1_desc: "Site institucional e catálogo digital de produtos personalizados, com apresentação de serviços e canais de contato.",
+
+        project_2_type: "Plataforma digital",
+        project_2_desc: "Projeto digital voltado à presença online e à criação de soluções para aproximar negócios e seus clientes.",
+
+        project_3_type: "Sistema web",
+        project_3_desc: "Plataforma de agendamento online desenvolvida para facilitar a organização de horários e o atendimento de profissionais autônomos.",
+
+        project_visit: "Visitar projeto",
+        projects_more: "Ver outros projetos →",
+
+        services_label: "Serviços",
+        services_title: "Soluções digitais para seu negócio",
+        services_subtitle: "Desenvolvimento personalizado para transformar suas ideias em projetos funcionais.",
+
+        srv_1_title: "Landing Pages",
+        srv_1_desc: "Páginas estratégicas para apresentar serviços, divulgar produtos e transformar visitantes em contatos e oportunidades.",
+
         srv_2_title: "Sites Institucionais",
-        srv_2_desc: "Sites completos e profissionais para empresas e autônomos que precisam transmitir autoridade, confiança e facilitar o contato.",
-        srv_3_title: "Otimização & Performance",
-        srv_3_desc: "Páginas leves, estrutura otimizada para SEO básico e experiência fluida tanto no celular quanto no computador.",
-        why_title: "Qualidade e experiência em cada detalhe",
-        why_subtitle: "Sem templates engessados: cada projeto é pensado para o objetivo do seu negócio.",
-        why_1_title: "Experiência técnica real",
-        why_1_desc: "Desenvolvimento profissional com boas práticas, código organizado e foco em estabilidade, segurança e carregamento rápido.",
-        why_2_title: "Feito para o celular primeiro",
-        why_2_desc: "A maioria dos seus clientes acessa pelo smartphone. Todo o layout é testado para ficar claro, rápido e fácil de clicar.",
-        why_3_title: "Atendimento para todo o Brasil",
-        why_3_desc: "Comunicação ágil e direta pelo WhatsApp, do briefing inicial até a publicação final do seu site no ar.",
-        why_4_title: "Integração com WhatsApp e Redes",
-        why_4_desc: "Botões de ação bem posicionados, links diretos para Instagram, Google e formulários para facilitar a vida do seu cliente.",
-        proc_title: "Como funciona o projeto",
-        proc_subtitle: "Um processo simples e transparente para colocar sua página no ar sem dor de cabeça.",
+        srv_2_desc: "Sites profissionais para empresas e autônomos que precisam fortalecer sua presença digital e transmitir credibilidade.",
+
+        srv_3_title: "Sistemas e Aplicações Web",
+        srv_3_desc: "Sistemas personalizados, plataformas online e aplicações para automatizar processos e resolver necessidades específicas.",
+
+        why_label: "Diferenciais",
+        why_title: "Tecnologia e cuidado em cada detalhe",
+        why_subtitle: "Cada projeto é pensado considerando os objetivos, as necessidades e a identidade do negócio.",
+
+        why_1_title: "Desenvolvimento sob medida",
+        why_1_desc: "Soluções construídas conforme as necessidades do projeto, evitando limitações desnecessárias de modelos prontos.",
+
+        why_2_title: "Experiência em dispositivos móveis",
+        why_2_desc: "Layouts responsivos, navegação intuitiva e atenção especial à experiência de quem acessa pelo celular.",
+
+        why_3_title: "Performance e organização",
+        why_3_desc: "Código organizado, atenção ao carregamento e boas práticas de desenvolvimento e SEO técnico.",
+
+        why_4_title: "Atendimento direto",
+        why_4_desc: "Comunicação direta com quem desenvolve seu projeto, desde o planejamento até a publicação.",
+
+        tech_label: "Tecnologias",
+        tech_title: "Ferramentas para construir boas soluções",
+        tech_subtitle: "Tecnologias utilizadas no desenvolvimento de projetos web, aplicações e integrações.",
+        tech_note: "A escolha das tecnologias depende das características e necessidades de cada projeto.",
+
+        proc_label: "Processo",
+        proc_title: "Como funciona o desenvolvimento",
+        proc_subtitle: "Um processo simples e transparente para transformar sua ideia em um projeto publicado.",
+
         proc_1_tag: "Passo 01",
-        proc_1_title: "Alinhamento",
-        proc_1_desc: "Conversamos no WhatsApp para entender seu público, seu serviço e o objetivo da página.",
+        proc_1_title: "Planejamento",
+        proc_1_desc: "Conversamos para entender seu negócio, suas necessidades e o objetivo do projeto.",
+
         proc_2_tag: "Passo 02",
-        proc_2_title: "Criação e Ajustes",
-        proc_2_desc: "Desenvolvo o design e o código sob medida e envio a prévia para você revisar e aprovar.",
+        proc_2_title: "Desenvolvimento",
+        proc_2_desc: "O projeto é desenvolvido e apresentado para avaliação, com ajustes conforme o alinhamento realizado.",
+
         proc_3_tag: "Passo 03",
         proc_3_title: "Publicação",
-        proc_3_desc: "Com tudo aprovado, sua página vai ao ar rápida, responsiva e pronta para receber clientes.",
-        port_title: "Quer ver alguns trabalhos?",
-        port_desc: "Acesse meu portfólio básico para conferir projetos já publicados. Ele está em constante atualização, mas já dá para ter uma ideia do estilo e da qualidade das entregas.",
-        port_btn: "Acessar Portfólio →",
-        cta_title: "Vamos tirar seu site do papel?",
-        cta_subtitle: "Me chame no WhatsApp e conte um pouco sobre o seu projeto. Atendimento rápido para todo o Brasil.",
-        cta_wa: "Chamar no WhatsApp (42) 99935-9359",
-        footer_rights: "Desenvolvimento Web para todo o Brasil.",
-        wa_message: "Olá, Lucas! Vi sua página e gostaria de fazer um orçamento para criação de site/landing page."
+        proc_3_desc: "Após a aprovação, realizamos a publicação e os ajustes finais para colocar seu projeto no ar.",
+
+        cta_title: "Tem uma ideia? Vamos desenvolver juntos.",
+        cta_subtitle: "Conte um pouco sobre seu projeto. Vamos conversar sobre a melhor solução para seu negócio.",
+        cta_wa: "Conversar pelo WhatsApp",
+
+        footer_rights: "Desenvolvimento Web em Ponta Grossa e para todo o Brasil.",
+
+        wa_message: "Olá, Lucas! Conheci seu site e gostaria de conversar sobre um projeto de desenvolvimento web."
       },
+
+
       en: {
+
+        nav_projects: "Projects",
         nav_services: "Services",
         nav_why: "Why Me",
-        nav_process: "How It Works",
-        nav_portfolio: "Portfolio",
+        nav_tech: "Technologies",
+        nav_process: "Process",
         nav_cta: "Get a Quote",
-        hero_eyebrow: "Serving all of Brazil • Quality & experience",
-        hero_title: 'High-Converting Landing Pages & <span>Professional Websites</span>',
-        hero_subtitle: "I elevate your company's digital presence with fast-loading pages, modern design, and a sharp focus on conversion — built to attract clients from Google and social media.",
-        hero_cta_wa: "Chat on WhatsApp",
-        hero_cta_portfolio: "View Portfolio",
-        trust_1: "100% responsive design",
-        trust_2: "Clean code & fast speed",
-        trust_3: "Direct contact with the dev",
-        services_title: "What I Build",
-        services_subtitle: "Tailor-made web solutions to position your brand online with credibility and performance.",
-        srv_1_title: "Conversion Landing Pages",
-        srv_1_desc: "Strategic pages crafted for Google Ads and Meta Ads campaigns, focused on turning visitors into WhatsApp leads.",
+
+        hero_eyebrow: "Web Development in Ponta Grossa, Brazil",
+
+        hero_title: 'Websites and Custom Web Solutions that <span>move your business forward</span>',
+
+        hero_subtitle: "I develop professional websites, landing pages and custom web applications for businesses and professionals in Brazil and beyond. Modern design, technology and a focus on your business goals.",
+
+        hero_cta_wa: "Discuss your project",
+        hero_cta_projects: "Explore projects",
+
+        trust_1: "Responsive design",
+        trust_2: "Custom development",
+        trust_3: "Direct contact with the developer",
+
+        projects_label: "Portfolio",
+        projects_title: "Projects brought to life",
+        projects_subtitle: "Explore some of the digital projects and solutions I have developed.",
+
+        project_1_type: "Business website",
+        project_1_desc: "Business website and digital catalog for customized products, featuring services and contact channels.",
+
+        project_2_type: "Digital platform",
+        project_2_desc: "A digital project focused on online presence and solutions that bring businesses and their customers closer.",
+
+        project_3_type: "Web application",
+        project_3_desc: "Online appointment scheduling platform designed to help independent professionals organize their schedules and customer service.",
+
+        project_visit: "Visit project",
+        projects_more: "Explore more projects →",
+
+        services_label: "Services",
+        services_title: "Digital solutions for your business",
+        services_subtitle: "Custom development to turn your ideas into functional projects.",
+
+        srv_1_title: "Landing Pages",
+        srv_1_desc: "Strategic pages designed to present services, promote products and turn visitors into contacts and opportunities.",
+
         srv_2_title: "Business Websites",
-        srv_2_desc: "Complete, professional websites for businesses and freelancers looking to build authority, trust, and clear communication.",
-        srv_3_title: "Speed & Optimization",
-        srv_3_desc: "Lightweight pages with clean SEO fundamentals and a smooth browsing experience on both mobile and desktop.",
-        why_title: "Quality and experience in every detail",
-        why_subtitle: "No rigid templates: every project is tailored to your business goals.",
-        why_1_title: "Real technical experience",
-        why_1_desc: "Professional development following best practices, organized code, and a focus on stability, security, and fast load times.",
-        why_2_title: "Mobile-first approach",
-        why_2_desc: "Most of your clients browse on their phones. Every layout is tested to be clear, fast, and easy to tap.",
-        why_3_title: "Serving clients nationwide",
-        why_3_desc: "Fast, direct communication via WhatsApp, from the initial briefing to launching your website live.",
-        why_4_title: "WhatsApp & Social Integration",
-        why_4_desc: "Well-placed call-to-action buttons and direct links to Instagram, Google, and contact channels to make reaching you effortless.",
-        proc_title: "How It Works",
-        proc_subtitle: "A simple, transparent process to get your page live without the headache.",
+        srv_2_desc: "Professional websites for businesses and independent professionals looking to strengthen their online presence and credibility.",
+
+        srv_3_title: "Web Applications",
+        srv_3_desc: "Custom systems, online platforms and applications designed to automate processes and solve specific business needs.",
+
+        why_label: "Why Work With Me",
+        why_title: "Technology and attention to every detail",
+        why_subtitle: "Every project is designed around the goals, needs and identity of your business.",
+
+        why_1_title: "Custom development",
+        why_1_desc: "Solutions built around project requirements, avoiding unnecessary limitations from rigid templates.",
+
+        why_2_title: "Mobile-first experience",
+        why_2_desc: "Responsive layouts, intuitive navigation and special attention to the mobile browsing experience.",
+
+        why_3_title: "Performance and organization",
+        why_3_desc: "Organized code, loading performance and development and technical SEO best practices.",
+
+        why_4_title: "Direct communication",
+        why_4_desc: "Direct communication with the person developing your project, from planning to launch.",
+
+        tech_label: "Technologies",
+        tech_title: "Tools to build great solutions",
+        tech_subtitle: "Technologies used in web development, applications and integrations.",
+        tech_note: "Technology choices depend on each project's characteristics and requirements.",
+
+        proc_label: "Process",
+        proc_title: "How development works",
+        proc_subtitle: "A simple and transparent process to turn your idea into a published project.",
+
         proc_1_tag: "Step 01",
-        proc_1_title: "Briefing",
-        proc_1_desc: "We chat on WhatsApp to understand your audience, your service, and the main goal of your page.",
+        proc_1_title: "Planning",
+        proc_1_desc: "We discuss your business, your requirements and the main goals of your project.",
+
         proc_2_tag: "Step 02",
-        proc_2_title: "Design & Review",
-        proc_2_desc: "I craft the custom design and code, then send a preview link for you to review and request tweaks.",
+        proc_2_title: "Development",
+        proc_2_desc: "The project is developed and presented for review, with adjustments based on our discussions.",
+
         proc_3_tag: "Step 03",
         proc_3_title: "Launch",
-        proc_3_desc: "Once approved, your page goes live — fast, responsive, and ready to bring in customers.",
-        port_title: "Want to see some work?",
-        port_desc: "Check out my starter portfolio for live projects. It's still growing, but it gives a great glimpse into my style and delivery quality.",
-        port_btn: "Open Portfolio →",
-        cta_title: "Ready to launch your website?",
-        cta_subtitle: "Message me on WhatsApp and tell me a bit about your project. Fast replies and service across Brazil.",
-        cta_wa: "WhatsApp +55 (42) 99935-9359",
-        footer_rights: "Web Development across Brazil.",
-        wa_message: "Hi Lucas! I saw your page and would like to request a quote for a website or landing page."
+        proc_3_desc: "After approval, we publish the project and complete the final adjustments.",
+
+        cta_title: "Have an idea? Let's build it together.",
+        cta_subtitle: "Tell me about your project. Let's discuss the best solution for your business.",
+        cta_wa: "Chat on WhatsApp",
+
+        footer_rights: "Web Development in Ponta Grossa and across Brazil.",
+
+        wa_message: "Hi Lucas! I found your website and would like to discuss a web development project."
       }
+
     };
+
 
     const langButtons = document.querySelectorAll('.lang-btn');
     const waLinks = document.querySelectorAll('.wa-link');
 
+
     function setLanguage(lang) {
-      const dict = translations[lang] || translations.pt;
-      document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+
+      const selectedLang = translations[lang] ? lang : 'pt';
+      const dict = translations[selectedLang];
+
+      document.documentElement.lang =
+        selectedLang === 'en' ? 'en' : 'pt-BR';
 
       document.querySelectorAll('[data-i18n]').forEach(el => {
+
         const key = el.getAttribute('data-i18n');
-        if (dict[key]) {
+
+        if (dict[key] !== undefined) {
           el.innerHTML = dict[key];
         }
+
       });
 
       const encodedMsg = encodeURIComponent(dict.wa_message);
+
       waLinks.forEach(link => {
-        link.href = `https://wa.me/5542999359359?text=${encodedMsg}`;
+
+        link.href =
+          `https://wa.me/5542999359359?text=${encodedMsg}`;
+
       });
 
       langButtons.forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+
+        const active =
+          btn.getAttribute('data-lang') === selectedLang;
+
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-pressed', String(active));
+
       });
 
       try {
-        localStorage.setItem('site_lang', lang);
+        localStorage.setItem('site_lang', selectedLang);
       } catch (e) {}
+
     }
 
+
     langButtons.forEach(btn => {
-      btn.addEventListener('click', () => setLanguage(btn.getAttribute('data-lang')));
+
+      btn.addEventListener('click', () => {
+
+        setLanguage(btn.getAttribute('data-lang'));
+
+      });
+
     });
 
-    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+
 
     let savedLang = 'pt';
+
     try {
       savedLang = localStorage.getItem('site_lang') || 'pt';
     } catch (e) {}
+
     setLanguage(savedLang);
+
   </script>
+
 </body>
 </html>
